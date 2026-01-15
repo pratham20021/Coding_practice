@@ -1,11 +1,5 @@
 package Custom_Exception;
 
-class InvalidAgeException extends RuntimeException {
-    public InvalidAgeException(String message) {
-        super(message);
-    }
-}
-
 public class CustomExceptionDemo {
 
     public static void main(String[] args) {
